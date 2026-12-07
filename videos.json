@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-06T06:06:30.423Z",
+  "lastUpdated": "2026-12-07T06:09:40.744Z",
   "totalVideos": 50,
   "videos": [
+    {
+      "videoId": "wW5He3hasj0",
+      "title": "常頌主恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/wW5He3hasj0/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/wW5He3hasj0"
+    },
     {
       "videoId": "9N7UC4A32lk",
       "title": "十字架的爱｜十字架的爱",
@@ -179,7 +186,7 @@
     },
     {
       "videoId": "StRRWNV8Pno",
-      "title": "將身體獻上，當作活祭（羅馬書 12:1）｜經文默想 · 過新生活",
+      "title": "將身體獻上，當���活祭（羅馬書 12:1）｜經文默想 · 過新生活",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/StRRWNV8Pno/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/StRRWNV8Pno"
@@ -228,7 +235,7 @@
     },
     {
       "videoId": "R0qC6BXyKQg",
-      "title": "我必安然躺下睡觉",
+      "title": "���必安然躺下睡觉",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/R0qC6BXyKQg/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R0qC6BXyKQg"
@@ -344,13 +351,6 @@
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/HrkQjP0UfGk/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HrkQjP0UfGk"
-    },
-    {
-      "videoId": "qr6v1EPWnuA",
-      "title": "请来更新我",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/qr6v1EPWnuA/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/qr6v1EPWnuA"
     }
   ]
 }
