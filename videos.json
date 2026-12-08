@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-07T06:09:40.744Z",
+  "lastUpdated": "2026-12-08T06:06:42.138Z",
   "totalVideos": 50,
   "videos": [
+    {
+      "videoId": "zTSZAjHBBds",
+      "title": "磐石永固（詩篇 62 篇）｜粵語敬拜｜四海頌揚",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/zTSZAjHBBds/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/zTSZAjHBBds"
+    },
     {
       "videoId": "wW5He3hasj0",
       "title": "常頌主恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
@@ -186,7 +193,7 @@
     },
     {
       "videoId": "StRRWNV8Pno",
-      "title": "將身體獻上，當���活祭（羅馬書 12:1）｜經文默想 · 過新生活",
+      "title": "將身體獻上，當作活祭（羅馬書 12:1）｜經文默想 · 過新生活",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/StRRWNV8Pno/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/StRRWNV8Pno"
@@ -235,7 +242,7 @@
     },
     {
       "videoId": "R0qC6BXyKQg",
-      "title": "���必安然躺下睡觉",
+      "title": "我必安然躺下睡觉",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/R0qC6BXyKQg/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R0qC6BXyKQg"
@@ -344,13 +351,6 @@
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/LmUFUi45L7g/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LmUFUi45L7g"
-    },
-    {
-      "videoId": "HrkQjP0UfGk",
-      "title": "将生命献上",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/HrkQjP0UfGk/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/HrkQjP0UfGk"
     }
   ]
 }
