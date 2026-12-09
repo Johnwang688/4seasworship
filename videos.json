@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-08T06:06:42.138Z",
-  "totalVideos": 50,
+  "lastUpdated": "2026-12-09T06:07:54.558Z",
+  "totalVideos": 49,
   "videos": [
+    {
+      "videoId": "toVcM-YsuIs",
+      "title": "主前傾訴（詩篇 71 篇）｜粵語敬拜｜四海頌揚",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/toVcM-YsuIs/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/toVcM-YsuIs"
+    },
     {
       "videoId": "zTSZAjHBBds",
       "title": "磐石永固（詩篇 62 篇）｜粵語敬拜｜四海頌揚",
@@ -11,7 +18,7 @@
     },
     {
       "videoId": "wW5He3hasj0",
-      "title": "常頌主恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
+      "title": "常頌���恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/wW5He3hasj0/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wW5He3hasj0"
@@ -337,20 +344,6 @@
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/UokXWGxK6ts/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UokXWGxK6ts"
-    },
-    {
-      "videoId": "TKvviEVY5X8",
-      "title": "喜乐是我力量",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/TKvviEVY5X8/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/TKvviEVY5X8"
-    },
-    {
-      "videoId": "LmUFUi45L7g",
-      "title": "你与我同行",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/LmUFUi45L7g/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/LmUFUi45L7g"
     }
   ]
 }
