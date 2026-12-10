@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-09T06:07:54.558Z",
-  "totalVideos": 49,
+  "lastUpdated": "2026-12-10T06:08:29.587Z",
+  "totalVideos": 50,
   "videos": [
+    {
+      "videoId": "KcvGgjB5aHk",
+      "title": "得勝有餘（羅馬書 8 章）｜粵語敬拜｜四海頌揚",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/KcvGgjB5aHk/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/KcvGgjB5aHk"
+    },
+    {
+      "videoId": "adDi20tRUHo",
+      "title": "讚美我主（詩篇 145 篇）｜粵語敬拜｜四海頌揚",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/adDi20tRUHo/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/adDi20tRUHo"
+    },
     {
       "videoId": "toVcM-YsuIs",
       "title": "主前傾訴（詩篇 71 篇）｜粵語敬拜｜四海頌揚",
@@ -18,7 +32,7 @@
     },
     {
       "videoId": "wW5He3hasj0",
-      "title": "常頌���恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
+      "title": "常頌主恩（詩篇 103 篇）｜粵語敬拜｜四海頌揚",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/wW5He3hasj0/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wW5He3hasj0"
@@ -270,7 +284,7 @@
     },
     {
       "videoId": "V7nm5g7PIhI",
-      "title": "凡劳苦担重担的人",
+      "title": "凡劳苦���重担的人",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/V7nm5g7PIhI/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V7nm5g7PIhI"
@@ -337,13 +351,6 @@
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/iPi27wgMFVw/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iPi27wgMFVw"
-    },
-    {
-      "videoId": "UokXWGxK6ts",
-      "title": "Be Still and Know",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/UokXWGxK6ts/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/UokXWGxK6ts"
     }
   ]
 }
