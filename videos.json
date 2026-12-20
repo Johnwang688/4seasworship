@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-19T06:05:36.609Z",
+  "lastUpdated": "2026-12-20T06:05:34.508Z",
   "totalVideos": 50,
   "videos": [
+    {
+      "videoId": "tor9OwwCv5w",
+      "title": "以马内利（复古字符版 · Retro ASCII Edition）| 四海颂扬",
+      "channel": "4C Ministries",
+      "thumbnail": "https://i.ytimg.com/vi/tor9OwwCv5w/mqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/tor9OwwCv5w"
+    },
     {
       "videoId": "Js0vpcqw_2k",
       "title": "直到那日（啟示錄 21 章）｜粵語敬拜｜四海頌揚",
@@ -228,7 +235,7 @@
     },
     {
       "videoId": "StRRWNV8Pno",
-      "title": "將身體獻上���當作活祭（羅馬書 12:1）｜經文默想 · 過新生活",
+      "title": "將身體獻上，當作活祭（羅馬書 12:1）｜經文默想 · 過新生活",
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/StRRWNV8Pno/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/StRRWNV8Pno"
@@ -344,13 +351,6 @@
       "channel": "4C Ministries",
       "thumbnail": "https://i.ytimg.com/vi/X3b0xrlvZlQ/mqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X3b0xrlvZlQ"
-    },
-    {
-      "videoId": "p3hlwKN0eZY",
-      "title": "Abide in Me",
-      "channel": "4C Ministries",
-      "thumbnail": "https://i.ytimg.com/vi/p3hlwKN0eZY/mqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/p3hlwKN0eZY"
     }
   ]
 }
